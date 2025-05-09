@@ -2,10 +2,12 @@
 
 The party first assembled at **The Red Stag Public House** in Southwark. Some had come at the request of **Detective Inspector James Caldwell**; others were drawn by curiosity or prior involvement. They learned more of **Inspector Harold Drake’s disappearance**, a matter featured in the morning papers.
 
-![[Red Stag.webp]]
+![Red Stag](https://github.com/user-attachments/assets/0186be8e-4087-4a16-b16d-fe547e43d302)
 The Red Stag Public House.
 
 ![[Detective Inspector James Caldwell.png]]
+
+
 Detective Inspector James Caldwell.
 
 ![[Inspector Harold Drake (official photo).webp]]
