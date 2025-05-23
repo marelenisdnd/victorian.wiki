@@ -6,6 +6,22 @@ After finishing their discussion with Mr Henry Todd of **Todd’s Pawn and Curio
 
 The university group saw a contact of Father Grey - Nathaniel Graves, a former priest turned occult scholar.  He was able to tell them that the coin was likely Roman, from the second century, and the inscription, **"POTESTAS ET GLORIA AETERNA"** (meaning Power and Glory Eternal) was a common phrase on imperial coinage at the time.  After seeing the changes to the inscription, however, which he noted as being deliberate, he brought in a colleague to assist.  Dr Cornelius Blackwood, known to Genevieve and Ellie, was able to provide some information after observing the change using a candle - Ellie 'coined' the term *draconic* to describe the language used.  Dr Blackwood found the coin of some concern, saying the phrase "The Hoard Remembers" could suggest a collective consciousness, or a link between coins.  During the conversation, Ellie also suggested that visiting an asylum may prove fruitful, if the coins are having an effect on people.
 
+![Dr Cornelius Blackwood](https://github.com/user-attachments/assets/aad5bb17-9abf-405d-907c-05e2f201ca35)
+
+_Dr Cornelius Blackwood_
+
+
+
+The Fleet Street gang met Miss Reed, and then her mother, Miss Eleanor Reed, who greeted them all by name.  She was persuaded to reveal that Drake had indeed sent her a message, and after further conversation and Jack realising Miss Reed had lied about destroying the message, she handed it over.  It read:
+
+_"Miss Reed,_
+
+_Urgent matter. Pressing concern. No time for pleasantries. Request your expertise—peculiar coinage, foreign origin. Unnatural composition. Urgency increasing. Meet under gaslight, Docks, usual place, one hour past midnight._
+
+_They watch. They know. I am seen. Be wary. Speak to none. If I do not arrive, forget my name._
+
+_- D."_
+
 ![Bellamy   Reed Printers](https://github.com/user-attachments/assets/9076cf1a-8e28-4f87-a1d0-60c3c958e05c)
 
 _Bellamy & Reed Printers, 117 Fleet Street_
@@ -20,16 +36,6 @@ _Miss Reed_
 ![Eleanor Reed](https://github.com/user-attachments/assets/e6ab9962-a9cc-45fc-8c21-183ed391db0a)
 
 _Miss Eleanor Reed_
-
-The Fleet Street gang met Miss Reed, and then her mother, Miss Eleanor Reed, who greeted them all by name.  She was persuaded to reveal that Drake had indeed sent her a message, and after further conversation and Jack realising Miss Reed had lied about destroying the message, she handed it over.  It read:
-
-_"Miss Reed,_
-
-_Urgent matter. Pressing concern. No time for pleasantries. Request your expertise—peculiar coinage, foreign origin. Unnatural composition. Urgency increasing. Meet under gaslight, Docks, usual place, one hour past midnight._
-
-_They watch. They know. I am seen. Be wary. Speak to none. If I do not arrive, forget my name._
-
-_- D."_
 
 When asked about the Albion Accord, she replied that they would be interested in meeting the group - including those currently at the university, again mentioning them by name.  They were given an address, which Jack was familiar with - it was next door to her mother's house, Montague Place, in Bloomsbury.
 
