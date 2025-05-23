@@ -8,18 +8,18 @@ The university group saw a contact of Father Grey - Nathaniel Graves, a former p
 
 ![Bellamy   Reed Printers](https://github.com/user-attachments/assets/9076cf1a-8e28-4f87-a1d0-60c3c958e05c)
 
-Bellamy & Reed Printers, 117 Fleet Street
+_Bellamy & Reed Printers, 117 Fleet Street_
 
 ![Eleanor Reed's daughter](https://github.com/user-attachments/assets/e7b03310-b065-4912-9253-e2fc877b7a09)
 
 
-Miss Reed
+_Miss Reed_
 
 
 
 ![Eleanor Reed](https://github.com/user-attachments/assets/e6ab9962-a9cc-45fc-8c21-183ed391db0a)
 
-Miss Eleanor Reed
+_Miss Eleanor Reed_
 
 The Fleet Street gang met Miss Reed, and then her mother, Miss Eleanor Reed, who greeted them all by name.  She was persuaded to reveal that Drake had indeed sent her a message, and after further conversation and Jack realising Miss Reed had lied about destroying the message, she handed it over.  It read:
 
@@ -37,7 +37,7 @@ After rejoining each other and catching up, the party then headed to the Red Sta
 
 ![Red Stag](https://github.com/user-attachments/assets/844af8bc-2487-463f-8e01-f119a28dff67)
 
-The Red Stag Inn
+_The Red Stag Inn_
 
 
 In an attempt to gain a witness, Eddie had a somewhat frustrating conversation with a local rodent, but apart from getting across its slightly antagonistic world view, it wasn't able to provide much useful information.  Back inside the Red Stag Inn, the group was able to find out a bar worker had heard a choking sound that night, and a patron recollected the time, but despite looking outside the pub, they didn't see anything.  A police constable was summoned by Jack, and Old Tom's body was taken away.
@@ -50,13 +50,15 @@ Meeting outside Holloway House at Montague Place, Bloomsbury, a street lined wit
 
 ![Holloway House (exterior)](https://github.com/user-attachments/assets/2acff3f8-b743-465a-9fbd-bb354c0b70ad)
 
+_Holloway House_
+
 The heavy oak door, lacking any brass plaque or knocker, was plain and unremarkable. After knocking, the party found the door opened very slightly - but after pushing it wider, they saw no-one inside.  Instead, the entry hall was cold and silent, the air carried a faint scent of old books, dried lavender, and candle wax. The walls were lined with portraits of forgotten figures, their plaque names faded beyond recognition.
 
 After cautiously entering and calling out (with some of the party wondering if they were walking into a trap), a light appeared above, illuminating a first floor landing.  As the remainder of the group entered, the door closed itself behind them.  Ellie strode up the stairs, finding a first floor office, dimly lit, and filled with stacked files, coded letters, and maps of London with red thread linking locations.  A large oak desk sat near a fireplace, with an intricate grandfather clock against the wall.  Two high-backed chairs for visitors sit in front of the desk.  Behind the desk sits a woman, who after being asked introduces herself as Lady Arabella Holness, head of the Albion Accord.
 
 ![Lady Arabella Holness](https://github.com/user-attachments/assets/07e82a0a-c57a-455e-930f-2dae57a856b7)
 
-Lady Arabella Holness
+_Lady Arabella Holness_
 
 
 With the party asking questions, she describes the Accord as offering a **safe space for those experiencing strange phenomena**, as well as investigating mysteries that the regular forces cannot, as an auxiliary.  She says that the Accord has been looking at the party for some time, and it was she who instigated the invitations through DI James Caldwell - not an Accord member, but someone who they have worked with from time to time.  She invites the party to join the group, but says that they could use the current investigation as a chance for the party to get to know the Accord, and vice versa.  As a goodwill gesture, she offers unredacted versions of the documents the party has discovered so far, saying they have a little access inside the government.  These versions of the documents contain much new detail, but also describe that the information appears to have been redacted under the orders of Sir Percival Graves, second in command at the OUA - Office of Unnatural Affairs.  None of the party have heard of this organisation.  Lady Holness also offers a key piece of information Miss Reed left out - the address she was to meet Drake, in Limehouse.
@@ -68,6 +70,6 @@ Upon arriving in Limehouse, they had the idea to see a friend to some, Seth Bark
 
 ![Harold Drake (altered)](https://github.com/user-attachments/assets/2767d355-0f09-4d6b-b232-4fc576adcbd6)
 
-Altered Harold Drake
+_Altered Harold Drake_
 
 The party realise that while the skin or hide of Drake is very tough, attacks that breach the mind bypass his significant defences.  Drake is able to summon fiery spirits that can ignite objects or people, that can explode after being damaged, or merge with Drake to cauterise some of his wounds.  He is also able to summon fiery energy from the ground, which is much more intense closer to him.  His claws are sharp, and his bite causes weakness.  After a furious and frantic combat, which sees Eddie and Father Grey be knocked down, Drake takes a bullet that appears to kill him.  However, as he drops to the floor, his body becomes larger still, and his wings grow larger, like a giant bird or bat.  The fight is not over yet.
