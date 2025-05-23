@@ -70,6 +70,6 @@ Upon arriving in Limehouse, they had the idea to see a friend to some, Seth Bark
 
 ![Harold Drake (altered)](https://github.com/user-attachments/assets/2767d355-0f09-4d6b-b232-4fc576adcbd6)
 
-_Altered Harold Drake_
+_Harold Drake, mid-first alteration_
 
 The party realise that while the skin or hide of Drake is very tough, attacks that breach the mind bypass his significant defences.  Drake is able to summon fiery spirits that can ignite objects or people, that can explode after being damaged, or merge with Drake to cauterise some of his wounds.  He is also able to summon fiery energy from the ground, which is much more intense closer to him.  His claws are sharp, and his bite causes weakness.  After a furious and frantic combat, which sees Eddie and Father Grey be knocked down, Drake takes a bullet that appears to kill him.  However, as he drops to the floor, his body becomes larger still, and his wings grow larger, like a giant bird or bat.  The fight is not over yet.
